@@ -1,0 +1,17 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/burnout/route": "/api/burnout",
+  "/api/chat/route": "/api/chat",
+  "/dashboard/chat/page": "/dashboard/chat",
+  "/dashboard/focus/page": "/dashboard/focus",
+  "/dashboard/mood/page": "/dashboard/mood",
+  "/dashboard/page": "/dashboard",
+  "/dashboard/reports/page": "/dashboard/reports",
+  "/dashboard/settings/page": "/dashboard/settings",
+  "/dashboard/tasks/page": "/dashboard/tasks",
+  "/favicon.ico/route": "/favicon.ico",
+  "/login/page": "/login",
+  "/page": "/",
+  "/reports/page": "/reports"
+}
